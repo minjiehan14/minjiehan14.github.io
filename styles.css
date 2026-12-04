@@ -48,8 +48,16 @@ small, .muted { color: var(--muted); }
 .info-list li { margin-bottom: 6px; }
 .paper { padding: 17px 0; border-bottom: 1px solid #edf0f2; }
 .paper:first-of-type { padding-top: 4px; }
-.paper-title { font-weight: 600; margin-bottom: 3px; }
-.paper-meta { color: var(--muted); font-size: 15px; margin-bottom: 7px; }
+.paper-title {
+  font-weight: 600;
+  margin-bottom: 3px;
+}
+.paper-meta {
+  color: var(--muted);
+  font-size: 15px;
+  font-weight: 400;
+  margin-bottom: 7px;
+}
 details { margin-top: 6px; }
 summary { cursor: pointer; width: fit-content; color: var(--link); font-size: 15px; }
 details p { padding: 12px 16px; margin: 7px 0 0; border-left: 3px solid var(--border); background: #f7f9fa; font-size: 15.5px; line-height: 1.65; }
